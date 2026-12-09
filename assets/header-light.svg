@@ -110,7 +110,7 @@
   <line x1="489.6" y1="324" x2="489.6" y2="410" stroke="#E0DDDA" stroke-width="1"/>
   <text x="489.6" y="358" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="38" font-weight="600" letter-spacing="0.5" fill="#B47825">196</text>
   <text x="489.6" y="384" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11.5" letter-spacing="1.8" fill="#6D6860">SESSIONS</text>
-  <text x="489.6" y="401" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11.5" letter-spacing="1.8" fill="#6D6860">OVER 136 ACTIVE DAYS</text>
+  <text x="489.6" y="401" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11.5" letter-spacing="1.8" fill="#6D6860">OVER 135 ACTIVE DAYS</text>
   <line x1="710.4" y1="324" x2="710.4" y2="410" stroke="#E0DDDA" stroke-width="1"/>
   <text x="710.4" y="358" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="38" font-weight="600" letter-spacing="0.5" fill="#B47825">0</text>
   <text x="710.4" y="384" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace" font-size="11.5" letter-spacing="1.8" fill="#6D6860">DAY STREAK</text>
